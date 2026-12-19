@@ -2,6 +2,8 @@
 
 Site institucional estático (HTML + CSS + JS puro, sem dependências nem build), publicado pelo GitHub Pages.
 
+O contexto da empresa, da marca e das decisões fica no **cérebro da Dima**: `CLAUDE.md` + pasta `cerebro/`.
+
 ## Arquivos
 - `index.html` — página única, com as seções: abertura, Sobre (`#sobre`), Soluções (`#solucoes`), Tela tensionada (`#destaque`), Ambientes (`#ambientes`), Arquitetos e reforma (`#processo`), Marcas (`#marcas`) e Showroom/contato (`#contato`)
 - `styles.css` — linguagem visual e responsividade
